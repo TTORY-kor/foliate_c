@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: com.github.johnfactotum.Foliate\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-11-28 11:04+0800\n"
-"PO-Revision-Date: 2025-03-15 07:31+0200\n"
+"PO-Revision-Date: 2026-04-23 21:07+0300\n"
 "Last-Translator: Jonatan Nyberg\n"
 "Language-Team: \n"
 "Language: sv\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.6\n"
 
 #: src/annotations.js:137 src/annotations.js:172
 msgid "Bookmark deleted"
@@ -85,11 +85,11 @@ msgstr "Inga anteckningar"
 
 #: src/annotations.js:607
 msgid "The imported file has no annotations"
-msgstr "Den importerade filen har inga kommentarer"
+msgstr "Den importerade filen har inga anteckningar"
 
 #: src/annotations.js:625
 msgid "Cannot Import Annotations"
-msgstr "Kan inte importera kommentarer"
+msgstr "Kan inte importera anteckningar"
 
 #: src/annotations.js:626 src/book-viewer.js:716 src/library.js:644
 msgid "An error occurred"
@@ -97,18 +97,18 @@ msgstr "Ett fel uppstod"
 
 #: src/annotations.js:635
 msgid "You don’t have any annotations for this book"
-msgstr "Du har inga kommentarer till för den här boken"
+msgstr "Du har inga anteckningar för den här boken"
 
 #: src/annotations.js:648
 #, javascript-format
 msgid "Annotations for “%s”"
-msgstr "Anteckningar för “%s”"
+msgstr "Anteckningar för \"%s\""
 
 #: src/annotations.js:649
 #, javascript-format
 msgid "%d Annotation"
 msgid_plural "%d Annotations"
-msgstr[0] "%d anteckningar"
+msgstr[0] "%d anteckning"
 msgstr[1] "%d anteckningar"
 
 #: src/app.js:95 src/book-viewer.js:30
@@ -122,7 +122,7 @@ msgstr "Avbryt"
 
 #: src/app.js:136
 msgid "E-Book Files"
-msgstr "E-bok filer"
+msgstr "E-boksfiler"
 
 #: src/app.js:399 data/com.github.johnfactotum.Foliate.desktop.in:6
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:7
@@ -153,7 +153,7 @@ msgstr "Publicerad"
 #. Translators: this is the heading for the modified date
 #: src/book-info.js:137
 msgid "Updated"
-msgstr "Uppdatera"
+msgstr "Uppdaterad"
 
 #: src/book-info.js:138 src/library.js:77
 msgid "Language"
@@ -229,7 +229,7 @@ msgstr "Slutanteckning"
 
 #: src/book-viewer.js:35
 msgid "Go to Endnote"
-msgstr "Gå till ślutanteckning"
+msgstr "Gå till slutanteckning"
 
 #: src/book-viewer.js:36
 msgid "Note"
@@ -426,7 +426,7 @@ msgstr "Ta bort bok?"
 #: src/library.js:439
 msgid "Reading progress, annotations, and bookmarks will be permanently lost"
 msgstr ""
-"Läsförlopp, anteckningar och bokmärken kommer att gå förlorade permanent"
+"Läsframsteg, anteckningar och bokmärken kommer att gå förlorade permanent"
 
 #: src/library.js:441
 msgid "_Cancel"
@@ -495,11 +495,11 @@ msgstr "Lägg till"
 
 #: src/library.js:957
 msgid ""
-"You can browse and download books from OPDS catalogs. <a href=\"https://opds."
-"io\">Learn More…</a>"
+"You can browse and download books from OPDS catalogs. <a href=\"https://"
+"opds.io\">Learn More…</a>"
 msgstr ""
-"Du kan bläddra och hämta böcker från OPDS-kataloger. <a href=\"https://opds."
-"io\">Läs mer…</a>"
+"Du kan bläddra och hämta böcker från OPDS-kataloger. <a href=\"https://"
+"opds.io\">Läs mer…</a>"
 
 #: src/library.js:961
 msgid "URL"
@@ -520,7 +520,7 @@ msgid ""
 "creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA License</a>."
 msgstr ""
 "Från <a id=\"link\">Wiktionary</a>, släppt under <a href=\"https://"
-"creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA-licensen</a> ."
+"creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA-licensen</a>."
 
 #: src/selection-tools.js:38 src/selection-tools.js:51
 msgid "No Definitions Found"
@@ -536,12 +536,12 @@ msgstr "Wikipedia"
 
 #: src/selection-tools.js:50
 msgid ""
-"From <a id=\"link\">Wikipedia</a>, released under the <a href=\"https://en."
-"wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-"
+"From <a id=\"link\">Wikipedia</a>, released under the <a href=\"https://"
+"en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-"
 "ShareAlike_4.0_International_License\">CC BY-SA License</a>."
 msgstr ""
-"Från <a id=\"link\">Wikipedia</a>, släppt under <a href=\"https://en."
-"wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-"
+"Från <a id=\"link\">Wikipedia</a>, släppt under <a href=\"https://"
+"en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-"
 "ShareAlike_4.0_International_License\">CC BY-SA-licensen< /a>."
 
 #: src/selection-tools.js:52
@@ -611,11 +611,11 @@ msgstr ""
 
 #: src/utils.js:168
 msgid "Copied to clipboard"
-msgstr "Kopierade till urklipp"
+msgstr "Kopierat till urklipp"
 
 #: src/ui/annotation-popover.ui:13
 msgid "Highlight Style"
-msgstr "Markera stil"
+msgstr "Markeringsstil"
 
 #: src/ui/annotation-popover.ui:20 src/ui/annotation-row.ui:63
 #: src/ui/bookmark-row.ui:33
@@ -661,11 +661,11 @@ msgstr "Om Foliate"
 
 #: src/ui/book-viewer.ui:45
 msgid "All Sections"
-msgstr "Alla sektioner"
+msgstr "Alla avsnitt"
 
 #: src/ui/book-viewer.ui:50
 msgid "Current Section"
-msgstr "Nuvarande sektion"
+msgstr "Nuvarande avsnitt"
 
 #: src/ui/book-viewer.ui:57
 msgid "Match Whole Words Only"
@@ -677,7 +677,7 @@ msgstr "Matcha skiftläge"
 
 #: src/ui/book-viewer.ui:65
 msgid "Match Diacritics"
-msgstr "Matcha Diakritiska tecken"
+msgstr "Matcha diakritiska tecken"
 
 #: src/ui/book-viewer.ui:83
 msgid "Font & Layout Settings"
@@ -685,7 +685,7 @@ msgstr "Teckensnitt- & layoutinställningar"
 
 #: src/ui/book-viewer.ui:89
 msgid "Scrolled Mode"
-msgstr "Rullat läge"
+msgstr "Rullningsläge"
 
 #: src/ui/book-viewer.ui:93
 msgid "Invert Colors in Dark Mode"
@@ -697,7 +697,7 @@ msgstr "Dölj markören automatiskt"
 
 #: src/ui/book-viewer.ui:103
 msgid "Print…"
-msgstr "Skriva ut…"
+msgstr "Skriv ut…"
 
 #: src/ui/book-viewer.ui:107
 msgid "Inspector"
@@ -709,7 +709,7 @@ msgstr "Boken kan inte öppnas"
 
 #: src/ui/book-viewer.ui:177
 msgid "Details"
-msgstr "Detalj"
+msgstr "Detaljer"
 
 #: src/ui/book-viewer.ui:193
 msgid "Open Another File…"
@@ -721,7 +721,7 @@ msgstr "Fäst sidofält"
 
 #: src/ui/book-viewer.ui:253
 msgid "Book Menu"
-msgstr "Bok meny"
+msgstr "Bokmeny"
 
 #: src/ui/book-viewer.ui:260 src/ui/selection-popover.ui:17
 msgid "Find"
@@ -729,7 +729,7 @@ msgstr "Hitta"
 
 #: src/ui/book-viewer.ui:276
 msgid "Find in book…"
-msgstr "Hitta i bok…"
+msgstr "Hitta i boken…"
 
 #: src/ui/book-viewer.ui:313
 msgid "Contents"
@@ -741,11 +741,11 @@ msgstr "Anteckningar"
 
 #: src/ui/book-viewer.ui:403
 msgid "Select some text to add annotations"
-msgstr "Markera en del text för att lägga till kommentarer"
+msgstr "Markera en del text för att lägga till anteckningar"
 
 #: src/ui/book-viewer.ui:433
 msgid "Filter annotations…"
-msgstr "Filtrera kommentarer…"
+msgstr "Filtrera anteckningar…"
 
 #: src/ui/book-viewer.ui:447
 msgid "Bookmarks"
@@ -761,7 +761,7 @@ msgstr "Lägg till några bokmärken för att se dem här"
 
 #: src/ui/book-viewer.ui:498 src/ui/library-view.ui:42
 msgid "No Results Found"
-msgstr "Inga resultat funna"
+msgstr "Inga resultat hittades"
 
 #: src/ui/book-viewer.ui:499 src/ui/library-view.ui:43
 msgid "Try a different search"
@@ -789,7 +789,7 @@ msgstr "Zooma in"
 
 #: src/ui/book-viewer.ui:601
 msgid "Follow System Style"
-msgstr "Följ System stil"
+msgstr "Följ systemstilen"
 
 #: src/ui/book-viewer.ui:611
 msgid "Light Style"
@@ -818,7 +818,7 @@ msgstr "Format"
 #: src/ui/export-dialog.ui:29
 msgid "Choose “JSON” if you plan on importing annotations back to Foliate"
 msgstr ""
-"Välj \"JSON\" om du planerar att importera kommentarer tillbaka till Foliate"
+"Välj \"JSON\" om du planerar att importera anteckningar tillbaka till Foliate"
 
 #: src/ui/export-dialog.ui:33
 msgid "JSON"
@@ -864,7 +864,7 @@ msgstr "Importera"
 msgid ""
 "The identifier doesn’t match. These annotations may not be for this book."
 msgstr ""
-"Identifieraren matchar inte. Dessa kommentarer kanske inte är för den här "
+"Identifieraren matchar inte. Dessa anteckningar kanske inte hör till den här "
 "boken."
 
 #: src/ui/import-dialog.ui:34
@@ -925,11 +925,11 @@ msgstr "Berättande"
 
 #: src/ui/navbar.ui:162
 msgid "Time Left in Section"
-msgstr "Tid kvar i sektion"
+msgstr "Tid kvar i avsnittet"
 
 #: src/ui/navbar.ui:192
 msgid "Time Left in Book"
-msgstr "Tid kvar i bok"
+msgstr "Tid kvar i boken"
 
 #: src/ui/navbar.ui:226 src/ui/view-preferences-window.ui:159
 msgid "Page"
@@ -941,15 +941,15 @@ msgstr "Klistra in och gå"
 
 #: src/ui/navbar.ui:322
 msgid "Section"
-msgstr "Sektion"
+msgstr "Avsnitt"
 
 #: src/ui/navbar.ui:388
 msgid "First Section"
-msgstr "Första sektion"
+msgstr "Första avsnittet"
 
 #: src/ui/navbar.ui:397
 msgid "Previous Section"
-msgstr "Föregående sektion"
+msgstr "Föregående avsnitt"
 
 #: src/ui/navbar.ui:405
 msgid "Jump To…"
@@ -957,11 +957,11 @@ msgstr "Hoppa till…"
 
 #: src/ui/navbar.ui:414
 msgid "Next Section"
-msgstr "Nästa sektion"
+msgstr "Nästa avsnitt"
 
 #: src/ui/navbar.ui:423
 msgid "Last Section"
-msgstr "Sista sektion"
+msgstr "Sista avsnittet"
 
 #: src/ui/selection-popover.ui:12
 msgid "Highlight"
@@ -1005,11 +1005,11 @@ msgstr "Typsnitt"
 
 #: src/ui/view-preferences-window.ui:9
 msgid "Font Size"
-msgstr "Typsnitt storlek"
+msgstr "Teckensnittsstorlek"
 
 #: src/ui/view-preferences-window.ui:12
 msgid "Default Font Size"
-msgstr "Standard typsnitt storlek"
+msgstr "Standardteckensnitt"
 
 #: src/ui/view-preferences-window.ui:25
 msgid "Minimum Font Size"
@@ -1017,7 +1017,7 @@ msgstr "Minsta typsnitt storlek"
 
 #: src/ui/view-preferences-window.ui:40
 msgid "Font Family"
-msgstr "Typsnitt familj"
+msgstr "Teckensnittsfamilj"
 
 #: src/ui/view-preferences-window.ui:43
 msgid "Default Font"
@@ -1037,7 +1037,7 @@ msgstr "Åsidosätt utgivarens teckensnitt"
 
 #: src/ui/view-preferences-window.ui:71
 msgid "Serif Font"
-msgstr "Serif typsnitt"
+msgstr "Serifteckensnitt"
 
 #: src/ui/view-preferences-window.ui:84
 msgid "Sans-Serif Font"
@@ -1045,7 +1045,7 @@ msgstr "Sans-Serif typsnitt"
 
 #: src/ui/view-preferences-window.ui:97
 msgid "Monospace Font"
-msgstr "Monospace typsnitt"
+msgstr "Typsnitt med fast bredd"
 
 #: src/ui/view-preferences-window.ui:114
 msgid "Layout"
@@ -1101,7 +1101,7 @@ msgstr "Beteende"
 
 #: src/ui/view-preferences-window.ui:246
 msgid "Reduce Animation"
-msgstr "Minska animering"
+msgstr "Minska animationer"
 
 #: data/com.github.johnfactotum.Foliate.desktop.in:5
 msgid "E-Book Viewer"
@@ -1152,11 +1152,11 @@ msgstr "Bokmärken och anteckningar"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:19
 msgid "Find in book"
-msgstr "Hitta i bok"
+msgstr "Hitta i boken"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:20
 msgid "Quick dictionary lookup"
-msgstr "Snabbt uppslag i ordbok"
+msgstr "Snabba ordboksuppslag"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:55
 msgid "Fixed end of chapter cut off when chapter starts with page break"
@@ -1173,19 +1173,19 @@ msgstr "Åtgärdat ett prestandaproblem med OPDS-kataloger"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:64
 msgid "Added support for OPDS catalogs, now with support for OPDS 2.0"
-msgstr "Tillagt stöd för OPDS-kataloger, nu med stöd för OPDS 2.0"
+msgstr "Lagt till stöd för OPDS-kataloger, nu med stöd för OPDS 2.0"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:65
 msgid "Added option to override publisher font"
-msgstr "Tillagt alternativ för att åsidosätta utgivarens teckensnitt"
+msgstr "Lagt till alternativ för att åsidosätta utgivarens teckensnitt"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:66
 msgid "Added option to reduce animation"
-msgstr "Tillagt alternativ för att minska animering"
+msgstr "Lagt till alternativ för att minska animering"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:67
 msgid "Added support for JPEG XL in CBZ"
-msgstr "Tillagt stöd för JPEG XL i CBZ"
+msgstr "Lagt till stöd för JPEG XL i CBZ"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:68
 msgid "Fixed getting file from Tracker in Flatpak"
@@ -1193,7 +1193,7 @@ msgstr "Åtgärdat hämtning av fil från Tracker i Flatpak"
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:69
 msgid "Fixed parsing of non-year-only first-century and BCE dates"
-msgstr "Åtgärdat analys av datum från första århundradet och f.Kr"
+msgstr "Åtgärdat analys av datum från första århundradet och f.Kr."
 
 #: data/com.github.johnfactotum.Foliate.metainfo.xml.in:76
 msgid ""
